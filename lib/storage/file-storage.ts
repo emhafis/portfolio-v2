@@ -7,6 +7,7 @@ export const UPLOAD_CATEGORIES = [
   "certificates",
   "activities",
   "tech-stack",
+  "site-settings",
 ] as const;
 
 export type UploadCategory = (typeof UPLOAD_CATEGORIES)[number];
