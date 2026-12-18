@@ -8,7 +8,7 @@ import { verifySessionToken } from "@/lib/auth/session-token";
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const token = request.cookies.get(SESSION_COOKIE_NAME)?.value;
-  const session = verifySessionToken(token);
+  const session = verifySessionToken(token, Date.now());
   const isLoginRoute = pathname === "/admin/login";
 
   if (isLoginRoute) {

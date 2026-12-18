@@ -19,10 +19,7 @@ function signPayload(payload: string, secret: string): string {
   return createHmac("sha256", secret).update(payload).digest("base64url");
 }
 
-export function createSessionToken(
-  email: string,
-  now: number = Date.now(),
-): string {
+export function createSessionToken(email: string, now: number): string {
   const secret = getSessionSecret();
 
   if (!secret) {
@@ -43,7 +40,7 @@ export function createSessionToken(
 
 export function verifySessionToken(
   token: string | undefined | null,
-  now: number = Date.now(),
+  now: number,
 ): AdminSession | null {
   if (!token) {
     return null;

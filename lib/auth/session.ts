@@ -1,4 +1,5 @@
 import { cache } from "react";
+import { io } from "next/cache";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import {
@@ -12,7 +13,7 @@ import {
 } from "@/lib/auth/session-token";
 
 export async function createAdminSession(email: string): Promise<void> {
-  const token = createSessionToken(email);
+  const token = createSessionToken(email, Date.now());
   const cookieStore = await cookies();
 
   cookieStore.set(SESSION_COOKIE_NAME, token, {
@@ -34,7 +35,9 @@ export const getAdminSession = cache(
     const cookieStore = await cookies();
     const token = cookieStore.get(SESSION_COOKIE_NAME)?.value;
 
-    return verifySessionToken(token);
+    await io();
+
+    return verifySessionToken(token, Date.now());
   },
 );
 
