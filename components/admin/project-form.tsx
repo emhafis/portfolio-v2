@@ -26,7 +26,7 @@ export function ProjectForm({ project, nextOrder }: ProjectFormProps) {
   const isEdit = Boolean(project);
 
   return (
-    <form action={formAction} encType="multipart/form-data" className="space-y-6">
+    <form action={formAction} className="space-y-6">
       {project && <input type="hidden" name="id" value={project.id} />}
 
       <FormAlert error={state.error} success={state.success} />

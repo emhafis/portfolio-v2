@@ -62,7 +62,7 @@ export function SiteSettingsForm({ settings }: SiteSettingsFormProps) {
   };
 
   return (
-    <form action={formAction} encType="multipart/form-data" className="space-y-6">
+    <form action={formAction} className="space-y-6">
       <FormAlert error={state.error} success={state.success} />
 
       <FormSection

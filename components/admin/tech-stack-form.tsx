@@ -24,7 +24,7 @@ export function TechStackForm({ tech, nextOrder }: TechStackFormProps) {
   const isEdit = Boolean(tech);
 
   return (
-    <form action={formAction} encType="multipart/form-data" className="space-y-6">
+    <form action={formAction} className="space-y-6">
       {tech && (
         <input type="hidden" name="originalSlug" value={tech.slug} />
       )}

@@ -33,7 +33,7 @@ export function CertificateForm({
   const isEdit = Boolean(certificate);
 
   return (
-    <form action={formAction} encType="multipart/form-data" className="space-y-6">
+    <form action={formAction} className="space-y-6">
       {certificate && <input type="hidden" name="id" value={certificate.id} />}
 
       <FormAlert error={state.error} success={state.success} />

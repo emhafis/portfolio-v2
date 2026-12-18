@@ -29,7 +29,7 @@ export function ActivityForm({ activity, nextOrder }: ActivityFormProps) {
   const isEdit = Boolean(activity);
 
   return (
-    <form action={formAction} encType="multipart/form-data" className="space-y-6">
+    <form action={formAction} className="space-y-6">
       {activity && <input type="hidden" name="id" value={activity.id} />}
 
       <FormAlert error={state.error} success={state.success} />
