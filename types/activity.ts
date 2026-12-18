@@ -10,4 +10,7 @@ export interface Activity {
   description: string;
   thumbnail: string;
   images: string[];
+
+  published: boolean;
+  order: number;
 }

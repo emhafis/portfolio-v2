@@ -3,6 +3,9 @@
 export const projects: Project[] = [
   {
     id: 1,
+    published: true,
+    featured: true,
+    order: 1,
     slug: "patrol-management-system",
     title: "PLN Aceh - Patrol Management System",
     description:
@@ -32,6 +35,9 @@ export const projects: Project[] = [
   },
   {
     id: 2,
+    published: true,
+    featured: true,
+    order: 2,
     slug: "joeragan-properti-profile-website",
     title: "Joeragan Properti - Profile Website",
     description:
@@ -56,6 +62,9 @@ export const projects: Project[] = [
   },
   {
     id: 3,
+    published: true,
+    featured: true,
+    order: 3,
     slug: "taksim-hospital-web",
     title: "Klinik Utama Taksim Medika - Web",
     description:
@@ -80,6 +89,9 @@ export const projects: Project[] = [
   },
   {
     id: 4,
+    published: true,
+    featured: false,
+    order: 4,
     slug: "green-advisor-app",
     title: "GreenAdvisor App - Plant Recommendation & Classification",
     description:
@@ -112,6 +124,9 @@ export const projects: Project[] = [
   },
   {
     id: 5,
+    published: true,
+    featured: false,
+    order: 5,
     slug: "ulba-the-hotel-logo-design",
     title: "Ulba The Hotel - Logo Design",
     description:
@@ -134,6 +149,9 @@ export const projects: Project[] = [
   },
   {
     id: 6,
+    published: true,
+    featured: false,
+    order: 6,
     slug: "taksim-hospital-social-media-design",
     title: "Taksim Hospital - Social Media Design",
     description:

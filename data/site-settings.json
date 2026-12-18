@@ -1,0 +1,41 @@
+{
+  "profile": {
+    "name": "Muhammad Hafidz Arbanov",
+    "role": "App Dev & Graphic/UI Design Enthusiast",
+    "bio": "I enjoy exploring technology and design, constantly experimenting with new tools and ideas. Whether I'm designing or building a feature, I love the process of turning curiosity into something people can actually use.",
+    "profileImage": "/profile.jpg",
+    "cartoonImage": "/profile-cartoon.png",
+    "cvUrl": "/CV-Muhammad-Hafidz.pdf"
+  },
+  "currentFocus": [
+    "Frontend",
+    "Backend (Laravel)",
+    "UI Design",
+    "Product Thinking",
+    "Software Engineering",
+    "Graphic Design"
+  ],
+  "contact": {
+    "email": "emhafis04@gmail.com"
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "username": "emhafis",
+      "url": "https://github.com/emhafis",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "username": "emhafis",
+      "url": "https://linkedin.com/in/emhafis",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Instagram",
+      "username": "@apitarbanov",
+      "url": "https://www.instagram.com/apitarbanov/",
+      "icon": "instagram"
+    }
+  ]
+}

@@ -4,4 +4,6 @@ export interface Certificate {
   description: string;
   image: string;
   type: "image" | "pdf";
+  published: boolean;
+  order: number;
 }

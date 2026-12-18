@@ -1,0 +1,23 @@
+[
+  { "name": "Next.js", "slug": "nextjs", "icon": "/tech-stack/nextjs.svg", "order": 1 },
+  { "name": "React", "slug": "react", "icon": "/tech-stack/react.svg", "order": 2 },
+  { "name": "React (Vite)", "slug": "react-vite", "icon": "/tech-stack/react.svg", "order": 3 },
+  { "name": "Laravel", "slug": "laravel", "icon": "/tech-stack/laravel.svg", "order": 4 },
+  { "name": "Laravel API", "slug": "laravel-api", "icon": "/tech-stack/laravel.svg", "order": 5 },
+  { "name": "Supabase", "slug": "supabase", "icon": "/tech-stack/supabase.svg", "order": 6 },
+  { "name": "MySQL", "slug": "mysql", "icon": "/tech-stack/mysql.svg", "order": 7 },
+  { "name": "Tailwind CSS", "slug": "tailwind-css", "icon": "/tech-stack/tailwindcss.svg", "order": 8 },
+  { "name": "TypeScript", "slug": "typescript", "icon": "/tech-stack/typescript.svg", "order": 9 },
+  { "name": "JavaScript", "slug": "javascript", "icon": "/tech-stack/javascript.svg", "order": 10 },
+  { "name": "Node.js", "slug": "nodejs", "icon": "/tech-stack/nodejs.svg", "order": 11 },
+  { "name": "Python", "slug": "python", "icon": "/tech-stack/python.svg", "order": 12 },
+  { "name": "TensorFlow", "slug": "tensorflow", "icon": "/tech-stack/tensorflow.svg", "order": 13 },
+  { "name": "Kotlin (Android)", "slug": "kotlin-android", "icon": "/tech-stack/kotlin.svg", "order": 14 },
+  { "name": "Git", "slug": "git", "icon": "/tech-stack/git.svg", "order": 15 },
+  { "name": "REST API", "slug": "rest-api", "icon": "/tech-stack/rest-api.svg", "order": 16 },
+  { "name": "Cloud Infrastructure", "slug": "cloud-infrastructure", "icon": "/tech-stack/cloud.svg", "order": 17 },
+  { "name": "Figma", "slug": "figma", "icon": "/tech-stack/figma.svg", "order": 18 },
+  { "name": "Adobe Illustrator", "slug": "adobe-illustrator", "icon": "/tech-stack/adobe-illustrator.svg", "order": 19 },
+  { "name": "Adobe Photoshop", "slug": "adobe-photoshop", "icon": "/tech-stack/adobe-photoshop.svg", "order": 20 },
+  { "name": "Canva", "slug": "canva", "icon": "/tech-stack/canva.svg", "order": 21 }
+]

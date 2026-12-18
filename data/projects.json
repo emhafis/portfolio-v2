@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "published": true,
+    "featured": true,
+    "order": 1,
+    "slug": "patrol-management-system",
+    "title": "PLN Aceh - Patrol Management System",
+    "description": "A web-based K3/HSSE patrol monitoring system developed for PLN UID Aceh to monitor security patrol activities, attendance, incident reporting, and operational inspections across multiple PLN units in Aceh.",
+    "category": "Web Application",
+    "year": "2025 - Present",
+    "thumbnail": "/projects/patrol-system/ps-image-5.jpg",
+    "images": [
+      "/projects/patrol-system/ps-image-5.jpg",
+      "/projects/patrol-system/ps-image-1.jpg",
+      "/projects/patrol-system/ps-image-2.jpg",
+      "/projects/patrol-system/ps-image-3.jpg",
+      "/projects/patrol-system/ps-image-4.jpg",
+      "/projects/patrol-system/ps-image-6.jpg",
+      "/projects/patrol-system/ps-image-7.jpg"
+    ],
+    "tech": ["Laravel", "MySQL", "Tailwind CSS", "JavaScript", "Git"],
+    "learned": [
+      "Database Design",
+      "Role-Based Access Control",
+      "Authentication & Authorization",
+      "Laravel Application Development",
+      "Business Process Analysis",
+      "Enterprise System Development",
+      "Responsive Web Design"
+    ]
+  },
+  {
+    "id": 2,
+    "published": true,
+    "featured": true,
+    "order": 2,
+    "slug": "joeragan-properti-profile-website",
+    "title": "Joeragan Properti - Profile Website",
+    "description": "A modern company profile website built for a property development company to establish its digital presence, showcase property projects, and serve as a foundation for future business expansion features.",
+    "category": "Company Profile Website",
+    "year": "2025",
+    "thumbnail": "/projects/joeragan-properti-web/jp-image-1.jpg",
+    "images": [
+      "/projects/joeragan-properti-web/jp-image-1.jpg",
+      "/projects/joeragan-properti-web/jp-image-2.jpg"
+    ],
+    "tech": ["React (Vite)", "Laravel API", "Tailwind CSS", "JavaScript", "REST API"],
+    "learned": [
+      "React (Vite) Development",
+      "API Integration (Laravel)",
+      "Frontend Architecture",
+      "Responsive UI Design",
+      "Component-Based Design"
+    ],
+    "demo": "https://joeragan-web-fe.vercel.app/",
+    "github": "https://github.com/emhafis/joeragan-web-fe"
+  },
+  {
+    "id": 3,
+    "published": true,
+    "featured": true,
+    "order": 3,
+    "slug": "taksim-hospital-web",
+    "title": "Klinik Utama Taksim Medika - Web",
+    "description": "A healthcare web platform for Klinik Utama Taksim Medika, built to provide public access to doctor schedules and serve as a foundation for a scalable hospital management system.",
+    "category": "Web Application",
+    "year": "2026 - Present",
+    "thumbnail": "/projects/taksim-medika-web/tw-image-1.jpg",
+    "images": [
+      "/projects/taksim-medika-web/tw-image-1.jpg",
+      "/projects/taksim-medika-web/tw-image-2.jpg"
+    ],
+    "tech": ["Next.js", "Supabase", "Tailwind CSS", "TypeScript"],
+    "learned": [
+      "Next.js Development",
+      "UI/UX Implementation",
+      "API Integration (Supabase)",
+      "Frontend Architecture",
+      "Component-Based Design"
+    ],
+    "demo": "https://rstaksim.com/",
+    "github": "https://github.com/teukurijal/taksim_medika_fe"
+  },
+  {
+    "id": 4,
+    "published": true,
+    "featured": false,
+    "order": 4,
+    "slug": "green-advisor-app",
+    "title": "GreenAdvisor App - Plant Recommendation & Classification",
+    "description": "A machine learning-based mobile application developed as a Bangkit Academy Capstone Project to help users choose suitable plants based on regional altitude and identify plant types through leaf image classification.",
+    "category": "Mobile Application (Machine Learning)",
+    "year": "2023",
+    "thumbnail": "/projects/green-advisor-app/ga-image-1.jpg",
+    "images": [
+      "/projects/green-advisor-app/ga-image-1.jpg",
+      "/projects/green-advisor-app/ga-image-2.jpg",
+      "/projects/green-advisor-app/ga-image-3.jpg"
+    ],
+    "tech": [
+      "Kotlin (Android)",
+      "TensorFlow",
+      "Python",
+      "Node.js",
+      "Laravel",
+      "Cloud Infrastructure"
+    ],
+    "learned": [
+      "Cloud Architecture",
+      "Backend System Integration",
+      "Machine Learning Deployment",
+      "TensorFlow Model Integration",
+      "Cross-team Collaboration",
+      "API Design"
+    ],
+    "github": "https://github.com/orgs/green-advisor/repositories"
+  },
+  {
+    "id": 5,
+    "published": true,
+    "featured": false,
+    "order": 5,
+    "slug": "ulba-the-hotel-logo-design",
+    "title": "Ulba The Hotel - Logo Design",
+    "description": "A logo design project for Ulba The Hotel, focusing on creating a modern and elegant brand identity that reflects hospitality, comfort, and premium service.",
+    "category": "Graphic Design",
+    "year": "2026",
+    "thumbnail": "/projects/ulba-the-hotel/uh-image-1.jpg",
+    "images": [
+      "/projects/ulba-the-hotel/uh-image-1.jpg",
+      "/projects/ulba-the-hotel/uh-image-2.jpg",
+      "/projects/ulba-the-hotel/uh-image-3.jpg"
+    ],
+    "tech": ["Figma", "Adobe Illustrator"],
+    "learned": [
+      "Brand Identity Design",
+      "Logo Design Principles",
+      "Typography & Composition",
+      "Visual Communication"
+    ]
+  },
+  {
+    "id": 6,
+    "published": true,
+    "featured": false,
+    "order": 6,
+    "slug": "taksim-hospital-social-media-design",
+    "title": "Taksim Hospital - Social Media Design",
+    "description": "A social media design project for Taksim Hospital focused on creating consistent and engaging visual content to support healthcare communication and brand awareness.",
+    "category": "Graphic Design",
+    "year": "",
+    "thumbnail": "/projects/taksim-hospital-social/th-image-1.jpg",
+    "images": ["/projects/taksim-hospital-social/th-image-1.jpg"],
+    "tech": ["Figma", "Canva", "Adobe Photoshop"],
+    "learned": [
+      "Social Media Design",
+      "Visual Hierarchy",
+      "Brand Consistency",
+      "Content Layout Design"
+    ],
+    "demo": "https://www.instagram.com/rs_taksim/"
+  }
+]

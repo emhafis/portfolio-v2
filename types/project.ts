@@ -1,4 +1,3 @@
-
 export interface Project {
   id: number;
   slug: string;
@@ -16,4 +15,8 @@ export interface Project {
 
   demo?: string;
   github?: string;
+
+  published: boolean;
+  featured: boolean;
+  order: number;
 }

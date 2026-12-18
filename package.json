@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "admin:setup": "node scripts/admin-setup.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.91.0",

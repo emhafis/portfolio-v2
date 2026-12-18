@@ -1,5 +1,5 @@
 ﻿import { ShimmerImage } from "@/components/ui/shimmer-image";
-import type { TechStack } from "@/data/tech-stack";
+import type { TechStack } from "@/types/tech-stack";
 
 type TechStackListProps = {
   items: TechStack[];

@@ -1,8 +1,10 @@
-﻿import type { Activity } from "@/types/activity";
+import type { Activity } from "@/types/activity";
 
 export const activities: Activity[] = [
   {
     id: 1,
+    published: true,
+    order: 1,
     slug: "cbp-rupiah-educator",
     title: "CBP Rupiah Educator",
     category: "Community Education",
@@ -20,6 +22,8 @@ export const activities: Activity[] = [
   },
   {
     id: 2,
+    published: true,
+    order: 2,
     slug: "generasi-baru-indonesia-genbi",
     title: "Generasi Baru Indonesia (GenBI)",
     category: "Community Organization",
@@ -38,6 +42,8 @@ export const activities: Activity[] = [
   },
   {
     id: 3,
+    published: true,
+    order: 3,
     slug: "youth-advocacy-community-engagement",
     title: "Youth Advocacy & Community Engagement",
     category: "Community Organization",
