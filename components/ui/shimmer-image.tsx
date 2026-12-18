@@ -8,12 +8,14 @@ interface ShimmerImageProps {
   src: string;
   alt: string;
   className?: string;
+  onError?: () => void;
 }
 
 export function ShimmerImage({
   src,
   alt,
   className = "",
+  onError,
 }: ShimmerImageProps) {
   const [isLoaded, setIsLoaded] = useState(false);
   const [hasError, setHasError] = useState(false);
@@ -39,7 +41,10 @@ export function ShimmerImage({
             isLoaded ? "opacity-100" : "opacity-0"
           }`}
           onLoad={() => setIsLoaded(true)}
-          onError={() => setHasError(true)}
+          onError={() => {
+            setHasError(true);
+            onError?.();
+          }}
         />
       )}
     </div>

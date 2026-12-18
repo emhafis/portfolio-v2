@@ -62,7 +62,7 @@ export function About() {
                                   animate-[float_3s_ease-in-out_infinite]
                                 "
                     >
-                      Psst... Tap Here
+                      Tap
                     </div>
                   )}
 
